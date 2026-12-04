@@ -40,6 +40,23 @@ Plain, specific, honest. Say what was built, how it was checked and what its lim
 No hype words. Claims tools are "advisory only"; assistants at Liberty Mutual were pilots and demos.
 Facts to reuse verbatim: 17 years at Liberty Mutual, 11 as senior appraiser; building with AI since March 2026.
 
+## Sister brand: urPackage
+
+urPackage is Jared's Unreal modding label (since 2009). It shares this guide's skeleton and keeps its own accent.
+
+| Shared | urPackage only |
+|---|---|
+| Inter for body text, JetBrains Mono for numbers and labels | Chakra Petch for display headings |
+| Near-black backgrounds, hairline borders, real screenshots | Amber `#FFB61C` accent, highlight `#FFDE80`, background `#090808` |
+| Mono section labels with a `//` divider | urPackage lockup |
+
+Rules:
+- On Jared Fisher surfaces, amber appears only as the small urPackage badge or card. Violet stays the one accent.
+- On urPackage surfaces, the credit line reads "urPackage is made by Jared Fisher (jf1shh)".
+- On Jared Fisher surfaces, the bridge line reads "Also known in Unreal modding as urPackage, since 2009."
+- Mod services and rates live on the urPackage side only.
+- Contact: urPackage work goes to urpackage@gmail.com; Jared Fisher work goes to xjaredfisher@gmail.com.
+
 ## Where it applies
 
 | Surface | Status |
@@ -50,3 +67,4 @@ Facts to reuse verbatim: 17 years at Liberty Mutual, 11 as senior appraiser; bui
 | ClaimsRAG and harness READMEs | To do |
 | Portfolio page | Live at https://jf1shh.github.io/ (repo `jf1shh/jf1shh.github.io`): Ink background, Violet/Lavender gradients, Spark rare |
 | LinkedIn and profile README links to the portfolio | To do |
+| urPackage card on the portfolio and profile README | In review |
