@@ -10,7 +10,7 @@ I spent 17 years at Liberty Mutual, 11 of them as a senior appraiser. I started 
 
 In March 2026 I started teaching myself to build with AI, with no coding background. I build RAG tools and multi-agent workflows with AI coding agents. I write the requirements, direct the build, and check the results against the problem the tool is meant to solve.
 
-**[LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Live portfolio](https://jf1shh.github.io/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
+**[Email](mailto:xjaredfisher@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Live portfolio](https://jf1shh.github.io/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
 
 Elsewhere: [X](https://x.com/JaredFishe19708) · [Instagram](https://www.instagram.com/jf1shh/) · [itch.io](https://jf1shh.itch.io/) · Unreal modding as [urPackage](https://urpackage.github.io/)
 
@@ -44,7 +44,7 @@ A stunt-driving game where you direct the cut: drive each stunt, or hold to cut 
 
 My Unreal modding label. I have ported and rigged characters for UT2004 and UT3 since 2009: three released UT2004 packs with 113 characters, plus UT3 releases from 2009 to 2012. [Unrealizer](https://github.com/urpackage-org/Unrealizer) is its open-source tool for converting, viewing and mixing classic Unreal assets, UE1 to UE5.
 
-[Mod Hub](https://urpackage.github.io/) · [GitHub (urpackage-org)](https://github.com/urpackage-org) · [ModDB](https://www.moddb.com/members/urpackage)
+[Mod Hub](https://urpackage.github.io/) · [GitHub (urpackage-org)](https://github.com/urpackage-org) · [ModDB](https://www.moddb.com/members/urpackage) · Mod commissions: [urpackage@gmail.com](mailto:urpackage@gmail.com)
 
 ## Claims experience and AI enablement
 

@@ -55,6 +55,7 @@ Rules:
 - On urPackage surfaces, the credit line reads "urPackage is made by Jared Fisher (jf1shh)".
 - On Jared Fisher surfaces, the bridge line reads "Also known in Unreal modding as urPackage, since 2009."
 - Mod services and rates live on the urPackage side only.
+- Contact: urPackage work goes to urpackage@gmail.com; Jared Fisher work goes to xjaredfisher@gmail.com.
 
 ## Where it applies
 
