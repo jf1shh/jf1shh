@@ -42,7 +42,7 @@ A stunt-driving game where you direct the cut: drive each stunt, or hold to cut 
 
 <a href="https://urpackage.github.io/"><img src="https://img.shields.io/badge/urPackage-Mod%20Hub-FFB61C?style=flat-square&labelColor=090808" alt="urPackage Mod Hub"></a>
 
-My Unreal modding label. I have ported and rigged characters for UT2004 and UT3 since 2009: three released UT2004 packs with 113 characters, plus UT3 releases from 2009 to 2012. [Unrealizer](https://github.com/urpackage-org/Unrealizer) is its open-source tool for converting, viewing and mixing classic Unreal assets, UE1 to UE5.
+My Unreal modding label. I have ported and rigged characters for UT2004 and UT3 since 2009: four released UT2004 packs with 263 characters, plus UT3 releases from 2009 to 2010. [Unrealizer](https://github.com/urpackage-org/Unrealizer) is its open-source tool for converting, viewing and mixing classic Unreal assets, UE1 to UE5.
 
 [Mod Hub](https://urpackage.github.io/) · [GitHub (urpackage-org)](https://github.com/urpackage-org) · [ModDB](https://www.moddb.com/members/urpackage) · Mod commissions: [urpackage@gmail.com](mailto:urpackage@gmail.com)
 
