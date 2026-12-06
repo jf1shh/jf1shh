@@ -38,7 +38,7 @@ A stunt-driving game where you direct the cut: drive each stunt, or hold to cut 
 
 [Play](https://jf1shh.itch.io/jump-cut) · [Trailer](https://youtu.be/0jnfxe_LziE) · [Dev log](https://jf1shh.github.io/jump-cut-jam-tools/) · [Press kit](https://jf1shh.github.io/jump-cut-jam-tools/press-kit/) · [Source](https://github.com/jf1shh/jump-cut-jam-tools)
 
-### urPackage: Unreal modding since 2009
+### urPackage™: Unreal modding since 2009
 
 <a href="https://urpackage.github.io/"><img src="https://img.shields.io/badge/urPackage-Mod%20Hub-FFB61C?style=flat-square&labelColor=090808" alt="urPackage Mod Hub"></a>
 
