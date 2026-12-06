@@ -56,6 +56,10 @@ Rules:
 - On Jared Fisher surfaces, the bridge line reads "Also known in Unreal modding as urPackage, since 2009."
 - Mod services and rates live on the urPackage side only.
 - Contact: urPackage work goes to urpackage@gmail.com; Jared Fisher work goes to xjaredfisher@gmail.com.
+- Home: https://urpackage.net/ (the Mod Hub; `urpackage.github.io` redirects there). Use urpackage.net in every new link.
+- Trademark: write urPackage™ at the first or most prominent use (wordmark, page title, main heading, signature line), and add the footer note "urPackage™ and the “up” badge are trademarks of Jared Fisher." No ™ on favicons, avatars, alt text or URLs, never ®, and none on jf1shh, Unrealizer or Epic's marks.
+- Fan ports stay free and are never sold or gated behind a membership. Paid work covers labor on assets the client owns.
+- Name story: "urPackage" reads as "your package" (it gets delivered) and nods to UPackage, Unreal Engine's core package container.
 
 ## Where it applies
 
@@ -66,5 +70,6 @@ Rules:
 | CV master template | Violet `#7C3AED` accents |
 | ClaimsRAG and harness READMEs | To do |
 | Portfolio page | Live at https://jf1shh.github.io/ (repo `jf1shh/jf1shh.github.io`): Ink background, Violet/Lavender gradients, Spark rare |
-| LinkedIn and profile README links to the portfolio | To do |
-| urPackage card on the portfolio and profile README | In review |
+| Profile README link to the portfolio | Done |
+| LinkedIn link to the portfolio | To do |
+| urPackage card on the portfolio and profile README | Live, links to https://urpackage.net/ |
