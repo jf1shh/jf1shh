@@ -52,8 +52,8 @@ urPackage is Jared's Unreal modding label (since 2009). It shares this guide's s
 
 Rules:
 - On Jared Fisher surfaces, amber appears only as the small urPackage badge or card. Violet stays the one accent.
-- On urPackage surfaces, the credit line reads "urPackage is made by Jared Fisher (jf1shh)".
-- On Jared Fisher surfaces, the bridge line reads "Also known in Unreal modding as urPackage, since 2009."
+- Bridge line, word for word on every surface (both brands): "urPackage is made by Jared Fisher (jf1shh)." Jared Fisher surfaces may also say "Also known in Unreal modding as urPackage, since 2009."
+- Headshot: one photo everywhere (`assets/jared-fisher-headshot.png` here; `assets/jared-fisher-headshot.jpg`/`.webp` on the sites), cropped round. Violet `#7C3AED` ring on Jared Fisher surfaces, amber `#FFB61C` ring on urPackage surfaces. The photo is Jared only: brand avatars stay the JF_ mark and the "up" badge.
 - Mod services and rates live on the urPackage side only.
 - Contact: urPackage work goes to urpackage@gmail.com; Jared Fisher work goes to xjaredfisher@gmail.com.
 - Home: https://urpackage.net/ (the Mod Hub; `urpackage.github.io` redirects there). Use urpackage.net in every new link.
