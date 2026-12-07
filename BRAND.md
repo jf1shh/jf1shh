@@ -40,6 +40,23 @@ Plain, specific, honest. Say what was built, how it was checked and what its lim
 No hype words. Claims tools are "advisory only"; assistants at Liberty Mutual were pilots and demos.
 Facts to reuse verbatim: 17 years at Liberty Mutual, 11 as senior appraiser; building with AI since March 2026.
 
+## Story (one version everywhere)
+
+- 2005-2009: game design degrees, ITT Technical Institute (A.A.S. IT, Multimedia 2007; B.S. Digital Entertainment & Game Design 2009).
+- 2009-2010: hand-built UT2004 and UT3 character packs as urPackage.
+- 2008-2026: 17 years at Liberty Mutual, from the mailroom to 11 years as an auto appraiser.
+- March 2026: started building with AI, no coding background. Claims AI on the Jared Fisher side, Unrealizer and the packs on the urPackage side.
+
+Short bios (copy as-is):
+- Jared Fisher: "AI agent builder. 17 years in auto claims, 11 as a senior appraiser. I direct AI coding agents to build claims AI, developer tools and games. Unreal modding as urPackage since 2009."
+- urPackage: "Free Unreal Tournament character packs and Unrealizer, an open-source Unreal asset tool. Since 2009. urPackage is made by Jared Fisher (jf1shh)."
+
+## Public info rules
+
+- Public pages show a name, the two contact emails, and region at most ("remote (US)"). No phone number, street address, city, license numbers, employer HR details or personal life details.
+- The CV may list city and state for employers. Keep the phone number off any copy that gets posted publicly.
+- Never call a WIP project released.
+
 ## Sister brand: urPackage
 
 urPackage is Jared's Unreal modding label (since 2009). It shares this guide's skeleton and keeps its own accent.
@@ -69,7 +86,7 @@ Rules:
 | `assets/banner.svg` (this repo) | On brand |
 | CV master template | Violet `#7C3AED` accents |
 | ClaimsRAG and harness READMEs | To do |
-| Portfolio page | Live at https://jf1shh.github.io/ (repo `jf1shh/jf1shh.github.io`): Ink background, Violet/Lavender gradients, Spark rare |
+| Portfolio page | Live at https://jaredfisher.dev/ (repo `jf1shh/jf1shh.github.io`): Ink background, Violet/Lavender gradients, Spark rare |
 | Profile README link to the portfolio | Done |
 | LinkedIn link to the portfolio | To do |
 | urPackage card on the portfolio and profile README | Live, links to https://urpackage.net/ |

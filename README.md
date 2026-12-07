@@ -8,11 +8,11 @@
 
 I direct teams of AI agents to build real things: claims AI, developer tools and games.
 
-I spent 17 years at Liberty Mutual, 11 of them as a senior appraiser. I started in the mailroom in 2008, moved through claims support and total-loss work, and worked in auto appraisal from October 2014 to September 2026.
+I studied game design (B.S., ITT Technical Institute, 2009) and have made Unreal mods as urPackage since 2009. I then spent 17 years at Liberty Mutual: mailroom in 2008, claims support and total-loss work, then 11 years as an auto appraiser (2014 to 2026).
 
-In March 2026 I started teaching myself to build with AI, with no coding background. I build RAG tools and multi-agent workflows with AI coding agents. I write the requirements, direct the build, and check the results against the problem the tool is meant to solve.
+In March 2026 I started building with AI, with no coding background. I write the requirements, direct AI coding agents, and check the results against the problem the tool is meant to solve.
 
-**[Email](mailto:xjaredfisher@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Live portfolio](https://jf1shh.github.io/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
+**[Email](mailto:xjaredfisher@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Portfolio](https://jaredfisher.dev/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
 
 Elsewhere: [X](https://x.com/JaredFishe19708) · [Instagram](https://www.instagram.com/jf1shh/) · [itch.io](https://jf1shh.itch.io/) · Unreal modding as [urPackage](https://urpackage.net/)
 
@@ -34,21 +34,21 @@ An independent, local-first claims retrieval project, built with AI coding agent
 
 A spec-driven framework for AI-assisted app development, with six deployed web and mobile demos. CI runs contract-first Zod schemas, behavior-driven unit and end-to-end tests, and automated accessibility checks. A deterministic loop (sense, propose, act, verify, learn) detects drift and writes work orders for a coding agent. It has no embedded LLM and needs no API key.
 
-[Live showcase](https://jf1shh.github.io/agentic-app-harness/) · [Repository](https://github.com/jf1shh/agentic-app-harness)
+[Live showcase](https://jaredfisher.dev/agentic-app-harness/) · [Repository](https://github.com/jf1shh/agentic-app-harness)
 
 ### Jump Cut
 
 A stunt-driving game where you direct the cut: drive each stunt, or hold to cut past it. My solo entry to the 2026 Epic AI MegaJam (Nov 11-15), made in Unreal Engine 5.9 with AI agents (Claude Code).
 
-[Play](https://jf1shh.itch.io/jump-cut) · [Trailer](https://youtu.be/0jnfxe_LziE) · [Dev log](https://jf1shh.github.io/jump-cut-jam-tools/) · [Press kit](https://jf1shh.github.io/jump-cut-jam-tools/press-kit/) · [Source](https://github.com/jf1shh/jump-cut-jam-tools)
+[Play](https://jf1shh.itch.io/jump-cut) · [Trailer](https://youtu.be/0jnfxe_LziE) · [Dev log](https://jaredfisher.dev/jump-cut-jam-tools/) · [Press kit](https://jaredfisher.dev/jump-cut-jam-tools/press-kit/) · [Source](https://github.com/jf1shh/jump-cut-jam-tools)
 
 ### urPackage™: Unreal modding since 2009
 
 <a href="https://urpackage.net/"><img src="https://img.shields.io/badge/urPackage-Mod%20Hub-FFB61C?style=flat-square&labelColor=090808" alt="urPackage Mod Hub"></a>
 
-My Unreal modding label. I have ported and rigged characters for UT2004 and UT3 since 2009: four released UT2004 packs with 263 characters, plus UT3 releases from 2009 to 2010. [Unrealizer](https://github.com/urpackage-org/Unrealizer) is its open-source tool for converting, viewing and mixing classic Unreal assets, UE1 to UE5.
+My Unreal modding label since 2009: four released UT2004 character packs (263 characters) and hand-built UT3 ports from 2009 to 2010. [Unrealizer](https://github.com/urpackage-org/Unrealizer) is its free, open-source tool for converting, viewing and mixing classic Unreal assets, UE1 to UE5.
 
-[Mod Hub](https://urpackage.net/) · [GitHub (urpackage-org)](https://github.com/urpackage-org) · [ModDB](https://www.moddb.com/members/urpackage) · Mod commissions: [urpackage@gmail.com](mailto:urpackage@gmail.com)
+[Mod Hub](https://urpackage.net/) · [GitHub (urpackage-org)](https://github.com/urpackage-org) · [ModDB](https://www.moddb.com/members/urpackage) · Modding contact: [urpackage@gmail.com](mailto:urpackage@gmail.com)
 
 ## Claims experience and AI enablement
 
@@ -58,6 +58,6 @@ At Liberty Mutual, I designed and piloted a RAG-based appraisal assistant and bu
 
 ## What I'm looking for
 
-I am looking for AI product, solutions, implementation and enablement roles in insurance and claims, at InsurTechs, claims-software companies, carrier AI and claims-transformation teams, and in insurance AI evaluation. Frontline claims experience decides whether these tools get used. I am also open to auto damage appraisal and total-loss claims roles. I am based in Seattle, Washington, want remote work, and can start immediately.
+AI product, solutions, implementation and enablement roles in insurance and claims: InsurTechs, claims-software companies, carrier AI teams and insurance AI evaluation. Also open to auto damage appraisal and total-loss roles. Remote (US).
 
 [Connect on LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/).
