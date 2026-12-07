@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Jared Fisher, AI agent builder: claims AI, developer tools and games" width="100%">
+  <img src="assets/linkedin-banner.png" alt="Jared Fisher, AI agent builder: claims AI, developer tools and games" width="100%">
 </p>
 
 <img src="assets/jared-fisher-headshot.png" alt="Jared Fisher" width="96" height="96" align="right">
