@@ -2,6 +2,8 @@
   <img src="assets/banner.svg" alt="Jared Fisher, AI agent builder: claims AI, developer tools and games" width="100%">
 </p>
 
+<img src="assets/jared-fisher-headshot.png" alt="Jared Fisher" width="96" height="96" align="right">
+
 # Jared Fisher
 
 I direct teams of AI agents to build real things: claims AI, developer tools and games.
@@ -13,6 +15,8 @@ In March 2026 I started teaching myself to build with AI, with no coding backgro
 **[Email](mailto:xjaredfisher@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Live portfolio](https://jf1shh.github.io/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
 
 Elsewhere: [X](https://x.com/JaredFishe19708) · [Instagram](https://www.instagram.com/jf1shh/) · [itch.io](https://jf1shh.itch.io/) · Unreal modding as [urPackage](https://urpackage.net/)
+
+urPackage is made by Jared Fisher (jf1shh).
 
 ## Featured projects
 
