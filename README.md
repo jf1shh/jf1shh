@@ -14,7 +14,7 @@ In March 2026 I started building with AI, with no coding background. I write the
 
 **[Email](mailto:xjaredfisher@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Portfolio](https://jaredfisher.dev/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
 
-Elsewhere: [X](https://x.com/JaredFishe19708) · [Instagram](https://www.instagram.com/jf1shh/) · [itch.io](https://jf1shh.itch.io/) · Unreal modding as [urPackage](https://urpackage.net/)
+Elsewhere: [X](https://x.com/JaredFishe19708) · [Instagram](https://www.instagram.com/jf1shh/) · [itch.io](https://jf1shh.itch.io/) · [Epic Dev](https://dev.epicgames.com/community/profile/2zz21/jfishh) · Unreal modding as [urPackage](https://urpackage.net/)
 
 urPackage is made by Jared Fisher (jf1shh).
 
