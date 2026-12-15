@@ -85,8 +85,9 @@ Rules:
 | LinkedIn banner and photo | Already on brand |
 | `assets/banner.svg` (this repo) | On brand |
 | CV master template | Violet `#7C3AED` accents |
-| ClaimsRAG and harness READMEs | To do |
+| ClaimsRAG README | Done (links to https://jaredfisher.dev/) |
+| Harness README | To do |
 | Portfolio page | Live at https://jaredfisher.dev/ (repo `jf1shh/jf1shh.github.io`): Ink background, Violet/Lavender gradients, Spark rare |
 | Profile README link to the portfolio | Done |
-| LinkedIn link to the portfolio | To do |
+| LinkedIn link to the portfolio | Done |
 | urPackage card on the portfolio and profile README | Live, links to https://urpackage.net/ |

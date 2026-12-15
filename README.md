@@ -42,6 +42,12 @@ A stunt-driving game where you direct the cut: drive each stunt, or hold to cut 
 
 [Play](https://jf1shh.itch.io/jump-cut) · [Trailer](https://youtu.be/0jnfxe_LziE) · [Dev log](https://jaredfisher.dev/jump-cut-jam-tools/) · [Press kit](https://jaredfisher.dev/jump-cut-jam-tools/press-kit/) · [Source](https://github.com/jf1shh/jump-cut-jam-tools)
 
+### Jefferson's Adventures
+
+A cozy browser platformer starring an orange tabby: 18 short adventures across three chapters plus three seasonal stages (*Spooky Season*, *Feast Day*, and *Cozy Holidays*), in six languages, packed into a single HTML file with no ads or tracking.
+
+[Play](https://jaredfisher.dev/jefferson-adventures-play/) · [itch.io](https://jf1shh.itch.io/jefferson-adventures)
+
 ### urPackage™: Unreal modding since 2009
 
 <a href="https://urpackage.net/"><img src="https://img.shields.io/badge/urPackage-Mod%20Hub-FFB61C?style=flat-square&labelColor=090808" alt="urPackage Mod Hub"></a>
@@ -61,3 +67,7 @@ At Liberty Mutual, I designed and piloted a RAG-based appraisal assistant and bu
 AI product, solutions, implementation and enablement roles in insurance and claims: InsurTechs, claims-software companies, carrier AI teams and insurance AI evaluation. Also open to auto damage appraisal and total-loss roles. Remote (US).
 
 [Connect on LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/).
+
+---
+
+urPackage™ and the “up” badge are trademarks of Jared Fisher.
