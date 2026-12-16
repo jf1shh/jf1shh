@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/linkedin-banner.png" alt="Jared Fisher: claims AI" width="100%">
+  <img src="assets/linkedin-banner.png" alt="Jared Fisher, insurance AI product: claims AI adjusters can check, 17 years in auto claims" width="100%">
 </p>
 
 <img src="assets/jared-fisher-headshot.png" alt="Jared Fisher" width="96" height="96" align="right">
