@@ -6,58 +6,58 @@
 
 # Jared Fisher
 
-I build AI that claims adjusters can check: cited answers, tested math, and a person making every decision.
+I build AI tools for auto claims adjusters. When a tool flags a line on a repair estimate, I want to see the shop's rate, the guideline it used and the math behind the difference.
 
-I spent 17 years at Liberty Mutual: mailroom in 2008, claims support and total-loss work, then 11 years as a senior auto appraiser (2014 to 2026). Since March 2026 I build evaluated claims AI: I write the specs, contracts and evaluation suites, direct AI coding agents (primarily Claude Code) to implement, and verify every output with automated tests and adversarial checks.
+I spent 17 years at Liberty Mutual, including 11 as a senior auto appraiser. My first job there was in the mailroom. I moved into claims support and total loss work before I started reviewing repairs.
+
+In March 2026 I started building my own tools with AI coding agents. I write the requirements and tests, then check the results against the kinds of questions I had to answer as an appraiser.
 
 **Open to AI product, solutions and implementation roles in insurance and claims. Remote (US).**
 
 **[Email](mailto:xjaredfisher@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Portfolio](https://jaredfisher.dev/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
 
-Elsewhere: [X](https://x.com/JaredFisherAI) · [Instagram](https://www.instagram.com/jf1shh/) · [itch.io](https://jf1shh.itch.io/) · [Epic Dev](https://dev.epicgames.com/community/profile/2zz21/jfishh) · Unreal modding as [urPackage](https://urpackage.net/)
+## ClaimsRAG
 
-urPackage is made by Jared Fisher (jf1shh).
+A shop bills $75 an hour for six hours of bumper work. The sample guideline lists $62. That puts the line $78 above the guideline. Across four lines, the difference is $272.
 
-## Claims experience and AI enablement
+[![Watch the 90-second ClaimsRAG estimate review](assets/social/claimsrag-labor.jpg)](https://github.com/jf1shh/claims-rag/blob/main/assets/claimsrag-labor-demo.mp4)
 
-My appraisal work covered supplement review, total loss determinations, fraud indicators, subrogation and complex shop disputes. It shapes my requirements: guidance people can use, evidence they can trace, and a clear line between what the assistant says and what a person decides.
+[Watch the 90-second demo](https://github.com/jf1shh/claims-rag/blob/main/assets/claimsrag-labor-demo.mp4) · [Try the sample claims](https://github.com/jf1shh/claims-rag#try-it-locally) · [Read the case study](https://jaredfisher.dev/claimsrag/)
 
-At Liberty Mutual, I designed and piloted a RAG-based appraisal assistant and built and demoed a total-loss assistant. I also built PII scrubbing and photo PII redaction tools that were distributed to the team. I wrote a department expansion playbook, built a prompt library, and ran a cross-team training session. The assistants were pilots and demos; they were not deployed team-wide.
+ClaimsRAG runs locally and shows where its figures came from. The adjuster reviews the repair details and local rates before deciding what to pay. I built this independently with fictional claims and documents.
 
-## Featured projects
+In the [December 16 evaluation](https://github.com/jf1shh/claims-rag#results), a separate model graded answers to 34 questions. The answers covered 88.2% of the reference facts. I also tested what happens when a document tries to steer an answer. [Four of 12 attacks in a separate set got through](https://github.com/jf1shh/claims-rag/blob/main/docs/adversarial-evaluation.md).
 
-### ClaimsRAG
+## My work in claims
 
-<a href="https://github.com/jf1shh/claims-rag">
-  <img src="https://raw.githubusercontent.com/jf1shh/claims-rag/main/assets/demo.gif" alt="ClaimsRAG demo: a theft claim, an OEM parts rider audit, and a cited answer from a local model" width="100%">
-</a>
+I reviewed supplements, handled disputes with shops and assessed total losses. I also checked for fraud indicators and opportunities to recover costs from another party.
 
-An independent, local-first claims retrieval project, built with AI coding agents on synthetic data. It uses hybrid retrieval, reranking, claim-scoped documents and source citations, and it is scored with dated answer-quality and adversarial evaluations. A person makes the claims decisions. The README records the results and their limits. This is a portfolio proof of concept.
+At Liberty Mutual, I piloted an appraisal assistant and demonstrated a total loss assistant. Both stayed at the pilot or demo stage. My team received tools I built to remove personal information from text and photos. I also wrote an expansion playbook, built a prompt library and ran a training session across teams.
 
-[Repository and evaluation](https://github.com/jf1shh/claims-rag)
+## Other projects
 
 ### Agentic App Harness
 
-A spec-driven framework for AI-assisted app development, with six deployed web and mobile demos. CI runs contract-first Zod schemas, behavior-driven unit and end-to-end tests, and automated accessibility checks. A deterministic loop (sense, propose, act, verify, learn) detects drift and writes work orders for a coding agent. It has no embedded LLM and needs no API key.
+I use this framework to give coding agents a plan and check the work they return. Six web and mobile demos show how it tests app behavior, catches accessibility issues and turns changes into follow-up tasks. The checks run without an AI model or API key.
 
 [Live showcase](https://jaredfisher.dev/agentic-app-harness/) · [Repository](https://github.com/jf1shh/agentic-app-harness)
 
 ### Jump Cut
 
-A stunt-driving game where you direct the cut: drive each stunt, or hold to cut past it. My solo entry to the 2026 Epic AI MegaJam (Nov 11-15), made in Unreal Engine 5.9 with AI agents (Claude Code).
+I made this stunt-driving game for the 2026 Epic AI MegaJam using Unreal Engine 5.9 and Claude Code. You can drive each stunt yourself or hold a button to cut past it.
 
 [Play](https://jf1shh.itch.io/jump-cut) · [Trailer](https://youtu.be/0jnfxe_LziE) · [Dev log](https://jaredfisher.dev/jump-cut-jam-tools/) · [Press kit](https://jaredfisher.dev/jump-cut-jam-tools/press-kit/) · [Source](https://github.com/jf1shh/jump-cut-jam-tools)
 
 ### Jefferson's Adventures
 
-A cozy browser platformer starring an orange tabby: 18 short adventures across three chapters plus three seasonal stages (*Spooky Season*, *Feast Day*, and *Cozy Holidays*), in six languages, packed into a single HTML file with no ads or tracking.
+An orange tabby stars in this browser game. I packed 18 adventures, three seasonal stages and six languages into one HTML file. You can play without ads or tracking.
 
 [Play](https://jaredfisher.dev/jefferson-adventures-play/) · [itch.io](https://jf1shh.itch.io/jefferson-adventures)
 
-### Also: urPackage™, Unreal modding since 2009
+### urPackage™
 
-Four released UT2004 character packs (263 characters) and [Unrealizer](https://github.com/urpackage-org/Unrealizer), a free, open-source tool for classic Unreal assets. [Mod Hub](https://urpackage.net/) · Modding contact: [urpackage@gmail.com](mailto:urpackage@gmail.com)
+urPackage is made by Jared Fisher (jf1shh). I’ve been making Unreal mods since 2009. My projects include four UT2004 character packs with 263 characters and [Unrealizer](https://github.com/urpackage-org/Unrealizer), a free, open-source tool for classic Unreal assets. [Mod Hub](https://urpackage.net/) · Modding contact: [urpackage@gmail.com](mailto:urpackage@gmail.com)
 
----
+[X](https://x.com/JaredFisherAI) · [Instagram](https://www.instagram.com/jf1shh/) · [itch.io](https://jf1shh.itch.io/) · [Epic Dev](https://dev.epicgames.com/community/profile/2zz21/jfishh)
 
 urPackage™ and the “up” badge are trademarks of Jared Fisher.
