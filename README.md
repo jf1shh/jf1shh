@@ -1,22 +1,28 @@
 <p align="center">
-  <img src="assets/linkedin-banner.png" alt="Jared Fisher, AI agent builder: claims AI, developer tools and games" width="100%">
+  <img src="assets/linkedin-banner.png" alt="Jared Fisher: claims AI" width="100%">
 </p>
 
 <img src="assets/jared-fisher-headshot.png" alt="Jared Fisher" width="96" height="96" align="right">
 
 # Jared Fisher
 
-I direct teams of AI agents to build real things: claims AI, developer tools and games.
+I build AI that claims adjusters can check: cited answers, tested math, and a person making every decision.
 
-I studied game design (B.S., ITT Technical Institute, 2009) and have made Unreal mods as urPackage since 2009. I then spent 17 years at Liberty Mutual: mailroom in 2008, claims support and total-loss work, then 11 years as an auto appraiser (2014 to 2026).
+I spent 17 years at Liberty Mutual: mailroom in 2008, claims support and total-loss work, then 11 years as a senior auto appraiser (2014 to 2026). Since March 2026 I build evaluated claims AI: I write the specs, contracts and evaluation suites, direct AI coding agents (primarily Claude Code) to implement, and verify every output with automated tests and adversarial checks.
 
-In March 2026 I started building with AI, with no coding background. I write the requirements, direct AI coding agents, and check the results against the problem the tool is meant to solve.
+**Open to AI product, solutions and implementation roles in insurance and claims. Remote (US).**
 
 **[Email](mailto:xjaredfisher@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Portfolio](https://jaredfisher.dev/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
 
 Elsewhere: [X](https://x.com/JaredFisherAI) · [Instagram](https://www.instagram.com/jf1shh/) · [itch.io](https://jf1shh.itch.io/) · [Epic Dev](https://dev.epicgames.com/community/profile/2zz21/jfishh) · Unreal modding as [urPackage](https://urpackage.net/)
 
 urPackage is made by Jared Fisher (jf1shh).
+
+## Claims experience and AI enablement
+
+My appraisal work covered supplement review, total loss determinations, fraud indicators, subrogation and complex shop disputes. It shapes my requirements: guidance people can use, evidence they can trace, and a clear line between what the assistant says and what a person decides.
+
+At Liberty Mutual, I designed and piloted a RAG-based appraisal assistant and built and demoed a total-loss assistant. I also built PII scrubbing and photo PII redaction tools that were distributed to the team. I wrote a department expansion playbook, built a prompt library, and ran a cross-team training session. The assistants were pilots and demos; they were not deployed team-wide.
 
 ## Featured projects
 
@@ -48,25 +54,9 @@ A cozy browser platformer starring an orange tabby: 18 short adventures across t
 
 [Play](https://jaredfisher.dev/jefferson-adventures-play/) · [itch.io](https://jf1shh.itch.io/jefferson-adventures)
 
-### urPackage™: Unreal modding since 2009
+### Also: urPackage™, Unreal modding since 2009
 
-<a href="https://urpackage.net/"><img src="https://img.shields.io/badge/urPackage-Mod%20Hub-FFB61C?style=flat-square&labelColor=090808" alt="urPackage Mod Hub"></a>
-
-My Unreal modding label since 2009: four released UT2004 character packs (263 characters) and hand-built UT3 ports from 2009 to 2010. [Unrealizer](https://github.com/urpackage-org/Unrealizer) is its free, open-source tool for converting, viewing and mixing classic Unreal assets, UE1 to UE5.
-
-[Mod Hub](https://urpackage.net/) · [GitHub (urpackage-org)](https://github.com/urpackage-org) · [ModDB](https://www.moddb.com/members/urpackage) · Modding contact: [urpackage@gmail.com](mailto:urpackage@gmail.com)
-
-## Claims experience and AI enablement
-
-My appraisal work covered supplement review, total loss determinations, fraud indicators, subrogation and complex shop disputes. It shapes my requirements: guidance people can use, evidence they can trace, and a clear line between what the assistant says and what a person decides.
-
-At Liberty Mutual, I designed and piloted a RAG-based appraisal assistant and built and demoed a total-loss assistant. I also built PII scrubbing and photo PII redaction tools that were distributed to the team. I wrote a department expansion playbook, built a prompt library, and ran a cross-team training session. The assistants were pilots and demos; they were not deployed team-wide.
-
-## What I'm looking for
-
-AI product, solutions, implementation and enablement roles in insurance and claims: InsurTechs, claims-software companies, carrier AI teams and insurance AI evaluation. Also open to auto damage appraisal and total-loss roles. Remote (US).
-
-[Connect on LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/).
+Four released UT2004 character packs (263 characters) and [Unrealizer](https://github.com/urpackage-org/Unrealizer), a free, open-source tool for classic Unreal assets. [Mod Hub](https://urpackage.net/) · Modding contact: [urpackage@gmail.com](mailto:urpackage@gmail.com)
 
 ---
 

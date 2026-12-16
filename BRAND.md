@@ -48,7 +48,10 @@ Facts to reuse verbatim: 17 years at Liberty Mutual, 11 as senior appraiser; bui
 - March 2026: started building with AI, no coding background. Claims AI on the Jared Fisher side, Unrealizer and the packs on the urPackage side.
 
 Short bios (copy as-is):
-- Jared Fisher: "AI agent builder. 17 years in auto claims, 11 as a senior appraiser. I direct AI coding agents to build claims AI, developer tools and games. Unreal modding as urPackage since 2009."
+- Jared Fisher (short, 160 characters max): "Claims expert building AI that adjusters can check. 17 yrs in auto claims, 11 as senior appraiser. Built ClaimsRAG. Open to insurance AI product roles."
+- Jared Fisher (headline): "Insurance AI Product & Solutions | 17 yrs auto claims, 11 as senior appraiser | Built ClaimsRAG: cited, evaluated claims AI | RAG evals, agentic workflows, claims enablement | Remote (US)"
+- Jared Fisher (one line): "I build AI that claims adjusters can check: cited answers, tested math, and a person making every decision."
+- Target roles, same words everywhere: "AI product, solutions and implementation roles in insurance and claims. Remote (US)." Games and urPackage appear below the claims work, never in the headline.
 - urPackage: "Free Unreal Tournament character packs and Unrealizer, an open-source Unreal asset tool. Since 2009. urPackage is made by Jared Fisher (jf1shh)."
 
 ## Public info rules
