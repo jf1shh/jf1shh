@@ -75,7 +75,7 @@ Rules:
 - Bridge line, word for word on every surface (both brands): "urPackage is made by Jared Fisher (jf1shh)." Jared Fisher surfaces may also say "Also known in Unreal modding as urPackage, since 2009."
 - Headshot: one photo everywhere (`assets/jared-fisher-headshot.png` here; `assets/jared-fisher-headshot.jpg`/`.webp` on the sites), cropped round. Violet `#7C3AED` ring on Jared Fisher surfaces, amber `#FFB61C` ring on urPackage surfaces. The photo is Jared only: brand avatars stay the JF_ mark and the "up" badge.
 - Mod services and rates live on the urPackage side only.
-- Contact: urPackage work goes to urpackage@gmail.com; Jared Fisher work goes to xjaredfisher@gmail.com.
+- Contact: urPackage work goes to urpackage@gmail.com; Jared Fisher work goes to jared@jaredfisher.dev.
 - Home: https://urpackage.net/ (the Mod Hub; `urpackage.github.io` redirects there). Use urpackage.net in every new link.
 - Trademark: write urPackage™ at the first or most prominent use (wordmark, page title, main heading, signature line), and add the footer note "urPackage™ and the “up” badge are trademarks of Jared Fisher." No ™ on favicons, avatars, alt text or URLs, never ®, and none on jf1shh, Unrealizer or Epic's marks.
 - Fan ports stay free and are never sold or gated behind a membership. Paid work covers labor on assets the client owns.

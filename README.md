@@ -14,7 +14,7 @@ In March 2026 I started building my own tools with AI coding agents. I write the
 
 **Open to AI product, solutions and implementation roles in insurance and claims. Remote (US).**
 
-**[Email](mailto:xjaredfisher@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Portfolio](https://jaredfisher.dev/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
+**[Email](mailto:jared@jaredfisher.dev) · [LinkedIn](https://www.linkedin.com/in/jaredfisher-ai/) · [YouTube](https://www.youtube.com/@JaredFisherBuilds) · [Portfolio](https://jaredfisher.dev/) · [GitHub repositories](https://github.com/jf1shh?tab=repositories)**
 
 ## ClaimsRAG
 
