@@ -32,7 +32,7 @@ In the [December 16 evaluation](https://github.com/jf1shh/claims-rag#results), a
 
 I reviewed supplements, handled disputes with shops and assessed total losses. I also checked for fraud indicators and opportunities to recover costs from another party.
 
-At Liberty Mutual, I piloted an appraisal assistant and demonstrated a total loss assistant. Both stayed at the pilot or demo stage. My team received tools I built to remove personal information from text and photos. I also wrote an expansion playbook, built a prompt library and ran a training session across teams.
+At Liberty Mutual, I piloted an appraisal assistant and demoed it to VP and Director leaders. I also built a total loss assistant for a colleague in Total Loss (never formally demoed). Neither moved past the pilot or prototype stage. My team received tools I built to remove personal information from text and photos. I also wrote an expansion playbook, built a prompt library and ran a training session across teams.
 
 ## Other projects
 
